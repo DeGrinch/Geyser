@@ -45,3 +45,7 @@ project(":viaproxy").projectDir = file("bootstrap/viaproxy")
 plugins {
     id("org.gradle.toolchains.foojay-resolver-convention") version ("1.0.0")
 }
+
+// CMO Java 26.4 compatibility dependencies
+includeBuild("dependencies/MCProtocolLib")
+includeBuild("dependencies/cloud-minecraft")
