@@ -41,6 +41,7 @@ final class Bedrock26_50 extends ConversionHelper {
             return removeStates(tag, "attached_bit");
         });
 
+        addItem(Items.ICICLE, Items.POINTED_DRIPSTONE);
         addItem(Items.FROSTBITE_SPAWN_EGG, Items.ZOMBIE_SPAWN_EGG);
         addItem(Items.ICE_BALL, Items.SNOWBALL);
 
